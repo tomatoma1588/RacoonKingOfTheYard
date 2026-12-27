@@ -1,0 +1,53 @@
+{
+  "costGrowth": 1.15,
+  "upgrades": [
+    {
+      "id": "paws",
+      "type": "Paws",
+      "name": "Ловкие лапки",
+      "shortEffect": "Больше крышек и урона за тап",
+      "baseCost": 10,
+      "raisesRaccoonLevel": true
+    },
+    {
+      "id": "brother",
+      "type": "Brother",
+      "name": "Младший брат",
+      "shortEffect": "Автоклик вне боя",
+      "baseCost": 25,
+      "raisesRaccoonLevel": true
+    },
+    {
+      "id": "shield",
+      "type": "Shield",
+      "name": "Крышка-щит с гвоздём",
+      "shortEffect": "Шанс критического тапа",
+      "baseCost": 50,
+      "raisesRaccoonLevel": true
+    },
+    {
+      "id": "soda",
+      "type": "Soda",
+      "name": "Банка газировки",
+      "shortEffect": "Выше максимум комбо (до x3)",
+      "baseCost": 80,
+      "raisesRaccoonLevel": false
+    },
+    {
+      "id": "night",
+      "type": "Night",
+      "name": "Ночная смена",
+      "shortEffect": "Дольше офлайн-доход (до 8 часов)",
+      "baseCost": 120,
+      "raisesRaccoonLevel": false
+    },
+    {
+      "id": "gang",
+      "type": "Gang",
+      "name": "Банда енотов",
+      "shortEffect": "Сильный пассивный доход",
+      "baseCost": 200,
+      "raisesRaccoonLevel": false
+    }
+  ]
+}
